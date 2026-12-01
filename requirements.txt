@@ -1,0 +1,7 @@
+streamlit>=1.51.0,<2.0.0
+plotly>=6.0.0,<8.0.0
+yfinance>=1.0.0,<2.0.0
+pandas>=2.2.0,<3.0.0
+requests>=2.27.0,<3.0.0
+curl_cffi>=0.17.0,<1.0.0
+certifi>=2024.0.0
